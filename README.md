@@ -60,9 +60,5 @@ Mobile development exposure through collaborative Flutter projects.
 ## GitHub Activity
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Mosab-Anwar&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" alt="GitHub statistics" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mosab-Anwar&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" alt="Most used languages" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Mosab-Anwar&amp;theme=transparent&amp;hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com/?user=Mosab-Anwar&amp;theme=dark&amp;hide_border=true&amp;hide_longest_streak=true&amp;ring=F85149&amp;fire=F85149&amp;currStreakNum=FFFFFF&amp;currStreakLabel=F85149&amp;sideNums=FFFFFF&amp;sideLabels=C9D1D9&amp;dates=8B949E&amp;background=0D1117&amp;card_width=460" alt="GitHub Activity" />
 </p>
